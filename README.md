@@ -80,9 +80,7 @@ window.RAIN_CONFIG = {
 
 ## 部署到 GitHub Pages
 
-仓库：`https://github.com/Stone-Pusher/Stone-Pusher.github.io`（用户站点，仓库名即 `<用户名>.github.io`），推送 `main` 后在 **Settings → Pages** 选 **Deploy from a branch → `main` → `/ (root)`** 即可。
-
-之后本地改完内容照常提交推送：
+仓库：`https://github.com/Stone-Pusher/Stone-Pusher.github.io`（用户站点），GitHub Pages 已启用（`main` / `/ (root)`），线上地址 **https://stone-pusher.github.io/**。本机 git 已通过 Git Credential Manager 登录 `Stone-Pusher`，之后改完内容照常提交推送：
 
 ```bash
 git add -A && git commit -m "更新文章" && git push
@@ -90,7 +88,7 @@ git add -A && git commit -m "更新文章" && git push
 
 站内所有链接、样式、脚本都是相对路径，直接工作。根目录的 `.nojekyll` 已就位，避免 GitHub 的 Jekyll 处理干扰。
 
-> 本机直连 github.com 不通，git 走的是本机代理并需关闭证书吊销检查：`GIT_SSL_NO_VERIFY=true git push`。推送时如弹窗要求登录，按提示在浏览器里授权即可。
+> 本机直连 github.com 不稳，git 走本机代理时可能需要 `GIT_SSL_NO_VERIFY=true git push`。
 
 ## 扩展（按需，目前均未启用）
 
