@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rain · 永无止境的飞升之旅</title>
+<meta name="description" content="Rain —— 西西弗斯的个人博客。一条通往格与后量子的技术线，一条写给荒诞、石头与清晨的随笔线。推石上山，其乐无穷。">
+<meta name="theme-color" content="#03060f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function(){
+  var d = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) d.classList.add('reduce');
+  var seen = false;
+  try { seen = sessionStorage.getItem('rain_intro_seen') === '1'; } catch (e) {}
+  var force = /[?&]intro=1/.test(location.search);
+  var willIntro = !reduce && (!seen || force);
+  if (!reduce && !willIntro) d.classList.add('enter');
+})();
+</script>
+</head>
+<body data-page="home">
+
+<!-- ============ 开场动画：逐光像素小鹿 ============ -->
+<div id="intro" aria-label="开场动画">
+  <canvas id="introCanvas" width="1440" height="810"></canvas>
+  <div class="intro-ui">
+    <div class="intro-top">
+      <span class="b"><i></i>RAIN // 永无止境的飞升之旅</span>
+      <span>OPENING 01 / 01</span>
+    </div>
+    <div class="intro-mid">
+      <div class="t1">RAIN</div>
+      <div class="t2">永无止境的飞升之旅</div>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-ch"><b id="introChNo">01</b><span id="introChName">踏雪疾行</span><span class="tc" id="introTc">00:00.0</span></div>
+      <button class="intro-skip" id="introSkip" type="button">跳过开场 <span>SKIP ⏭</span></button>
+    </div>
+    <div class="intro-hint">点击任意处 / ESC 跳过</div>
+  </div>
+</div>
+
+<div class="site">
+  <header id="nav-root"></header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" style="--d:40ms"><span class="bar"></span><b>PERSONAL BLOG</b><span>//</span><span>推石上山，其乐无穷</span></p>
+        <h1 class="hero-title glitch reveal" data-text="RAIN" style="--d:110ms">RAIN</h1>
+        <p class="hero-sub reveal" style="--d:190ms" data-scramble="永无止境的飞升之旅">永无止境的飞升之旅</p>
+        <p class="hero-lead reveal" style="--d:270ms">这里存放两样东西：一条通往<em>格与后量子</em>的技术线，一条写给<em>荒诞、石头与清晨</em>的随笔线。雨一直在落，石头一直滚——而我偏要在下落里谈飞升。</p>
+        <div class="hero-cta reveal" style="--d:350ms">
+          <a class="btn primary" href="posts.html">开始阅读<span class="ar">→</span></a>
+          <a class="btn" href="about.html">关于西西弗斯<span class="ar">↗</span></a>
+        </div>
+        <div class="hero-meta reveal" style="--d:430ms">
+          <span>BY <b>西西弗斯</b></span>
+          <span>EST. <b>2026</b></span>
+          <span><b>TECH</b> × <b>ESSAY</b></span>
+          <span>SYS.<b>ONLINE</b></span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" style="--d:240ms">
+        <div class="art-ring" aria-hidden="true"></div>
+        <div class="art-frame">
+          <i class="art-corner tl"></i><i class="art-corner tr"></i><i class="art-corner bl"></i><i class="art-corner br"></i>
+          <div class="art-win">
+            <img src="assets/deer.png" alt="星空海岸边闭目打坐的小鹿，头顶一圈青色光环" width="1080" height="1080">
+            <span class="art-scan" aria-hidden="true"></span>
+            <span class="art-tag"><b>FIG.01</b> // 逐光 · 像素小鹿</span>
+            <div class="art-hud"><span>HALO: ON</span><span>SIGNAL: STABLE</span></div>
+          </div>
+          <span class="px" style="left:5%; top:18%; --dx:14px; animation-delay:.2s"></span>
+          <span class="px m" style="right:3%; top:34%; --dx:-12px; animation-delay:1.4s"></span>
+          <span class="px a" style="left:11%; bottom:12%; --dx:10px; animation-delay:2.3s"></span>
+          <span class="px" style="right:17%; bottom:3%; --dx:-8px; animation-delay:3.1s; width:4px; height:4px"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="hi">PQC / LATTICE / LWE</span>
+        <span>CTF WRITEUPS</span>
+        <span class="warm">推石上山，其乐无穷</span>
+        <span>CAMUS · THE ABSURD</span>
+        <span class="hi">永无止境的飞升之旅</span>
+        <span>TECH × ESSAY</span>
+        <span>RAIN / STONE / ASCENT</span>
+        <span>POST-QUANTUM CRYPTOGRAPHY</span>
+        <span class="hi">PQC / LATTICE / LWE</span>
+        <span>CTF WRITEUPS</span>
+        <span class="warm">推石上山，其乐无穷</span>
+        <span>CAMUS · THE ABSURD</span>
+        <span class="hi">永无止境的飞升之旅</span>
+        <span>TECH × ESSAY</span>
+        <span>RAIN / STONE / ASCENT</span>
+        <span>POST-QUANTUM CRYPTOGRAPHY</span>
+      </div>
+    </div>
+
+    <!-- ============ 两条线 ============ -->
+    <section class="section" id="tracks">
+      <div class="sec-head reveal">
+        <div class="sec-left">
+          <span class="sec-no">01</span>
+          <h2 class="sec-title">两条线</h2>
+          <span class="sec-en">Two Tracks / One Stone</span>
+        </div>
+        <a class="sec-more" href="posts.html">全部文章 <span>→</span></a>
+      </div>
+
+      <div class="tracks">
+        <article class="track-card tech reveal" style="--d:60ms">
+          <span class="t-sweep" aria-hidden="true"></span>
+          <div class="track-top"><span class="track-code">TRACK.01 // TECH</span><span class="track-glyph">[ 格 · 密码 · 题 ]</span></div>
+          <h3 class="track-title">技术线<small>格与后量子的笔记</small></h3>
+          <p class="track-desc">LWE、格密码、后量子标准、CTF，以及那些必须一步一步推清楚的题。这里只写想明白的东西。</p>
+          <div class="post-list" id="homeTech"></div>
+          <div class="track-foot">
+            <a class="all" href="posts.html?t=tech">查看全部技术文章 <span class="ar">→</span></a>
+            <span class="cnt" id="cntTech">TOTAL 00 篇</span>
+          </div>
+        </article>
+
+        <article class="track-card essay reveal" style="--d:170ms">
+          <span class="t-sweep" aria-hidden="true"></span>
+          <div class="track-top"><span class="track-code">TRACK.02 // ESSAY</span><span class="track-glyph">[ 荒诞 · 石头 · 清晨 ]</span></div>
+          <h3 class="track-title">随笔线<small>给荒诞与清晨的念头</small></h3>
+          <p class="track-desc">不负责正确，只负责诚实。加缪、荒诞、推石头的清晨，还有一些没头没尾的念头。</p>
+          <div class="post-list" id="homeEssay"></div>
+          <div class="track-foot">
+            <a class="all" href="posts.html?t=essay">查看全部随笔 <span class="ar">→</span></a>
+            <span class="cnt" id="cntEssay">TOTAL 00 篇</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 宣言 ============ -->
+    <section class="manifesto reveal">
+      <p class="mf-line">应当想象<b>西西弗斯</b>是幸福的。</p>
+      <p class="mf-cite">—— 加缪《西西弗神话》</p>
+      <p class="mf-motto">推石上山，其乐无穷</p>
+    </section>
+  </main>
+
+  <div id="foot-root"></div>
+</div>
+
+<!-- ============ 页面转场层 ============ -->
+<div id="glitch" aria-hidden="true">
+  <div class="g-bands"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
+  <div class="g-scan"></div>
+  <div class="g-rgb"></div>
+  <div class="g-noise"></div>
+  <div class="g-px"><b style="--i:0"></b><b style="--i:1"></b><b style="--i:2"></b><b style="--i:3"></b><b style="--i:4"></b></div>
+  <div class="g-label"><span class="g-dot"></span><b>RAIN</b><span>//</span><span class="g-dest">TRANSFER</span></div>
+</div>
+
+<script src="js/posts.js"></script>
+<script src="js/deer.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>

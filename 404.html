@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>404 · 石头滚下去了 · RAIN</title>
+<meta name="description" content="页面不存在。">
+<meta name="theme-color" content="#03060f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function(){
+  var d = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { d.classList.add('reduce'); return; }
+  d.classList.add('enter');
+})();
+</script>
+</head>
+<body data-page="404">
+
+<div class="site">
+  <header id="nav-root"></header>
+
+  <main>
+    <section class="page-head">
+      <a class="crumb" href="index.html"><span>←</span> 首页 <b>HOME</b></a>
+      <p class="eyebrow"><span class="bar"></span><b>ERROR 404</b><span>//</span><span>此处没有路</span></p>
+      <h1 class="page-title glitch" data-text="404">404</h1>
+      <p class="page-desc">石头滚下去了，你要找的页面不在这里。可能是链接旧了，也可能是这一页还没写。要不要换一条路？</p>
+      <div class="hero-cta" style="margin-top:30px">
+        <a class="btn primary" href="index.html">回到首页<span class="ar">→</span></a>
+        <a class="btn" href="posts.html">全部文章<span class="ar">↗</span></a>
+      </div>
+    </section>
+
+    <section class="manifesto" style="padding-top:clamp(40px,8vh,90px)">
+      <p class="mf-motto">推石上山，其乐无穷</p>
+    </section>
+  </main>
+
+  <div id="foot-root"></div>
+</div>
+
+<div id="glitch" aria-hidden="true">
+  <div class="g-bands"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></div>
+  <div class="g-scan"></div>
+  <div class="g-rgb"></div>
+  <div class="g-noise"></div>
+  <div class="g-px"><b style="--i:0"></b><b style="--i:1"></b><b style="--i:2"></b><b style="--i:3"></b><b style="--i:4"></b></div>
+  <div class="g-label"><span class="g-dot"></span><b>RAIN</b><span>//</span><span class="g-dest">TRANSFER</span></div>
+</div>
+
+<script src="js/posts.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
