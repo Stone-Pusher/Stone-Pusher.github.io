@@ -4,8 +4,8 @@ window.RAIN_CONFIG = {
   author: '西西弗斯',
   motto: '推石上山，其乐无穷。',
   since: 2026,
-  github: '',
-  email: '',
+  github: 'Stone-Pusher',
+  email: '2505305055@qq.com',
   giscus: null
 };
 

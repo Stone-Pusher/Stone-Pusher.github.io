@@ -44,8 +44,8 @@ window.RAIN_CONFIG = {
   author: '西西弗斯',
   motto: '推石上山，其乐无穷。',
   since: 2026,
-  github: '',      // 填 GitHub 用户名后，「关于」页的按钮会自动变成链接
-  email: '',       // 填邮箱后同理
+  github: 'Stone-Pusher',         // 「关于」页的 GitHub 按钮
+  email: '2505305055@qq.com',     // 「关于」页的邮箱按钮
   giscus: null     // 评论：见下方「扩展」
 };
 ```
@@ -80,21 +80,17 @@ window.RAIN_CONFIG = {
 
 ## 部署到 GitHub Pages
 
-仓库已初始化好本地 git（`main` 分支，已提交）。只需三步：
+仓库：`https://github.com/Stone-Pusher/Stone-Pusher.github.io`（用户站点，仓库名即 `<用户名>.github.io`），推送 `main` 后在 **Settings → Pages** 选 **Deploy from a branch → `main` → `/ (root)`** 即可。
 
-1. 在 GitHub 新建仓库。想把站点放在 `https://<用户名>.github.io/`，仓库名就填 `<用户名>.github.io`；想要项目地址（`https://<用户名>.github.io/rain/`），仓库名随意，比如 `rain`。**不要**勾选 README / .gitignore 初始化，空仓库即可。
-2. 在项目根目录关联并推送：
+之后本地改完内容照常提交推送：
 
 ```bash
-git remote add origin https://github.com/<用户名>/<仓库名>.git
-git push -u origin main
+git add -A && git commit -m "更新文章" && git push
 ```
 
-3. 打开仓库 **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 `main`、目录选 `/ (root)`，保存。等 1–2 分钟，页面上方会给出访问地址。
+站内所有链接、样式、脚本都是相对路径，直接工作。根目录的 `.nojekyll` 已就位，避免 GitHub 的 Jekyll 处理干扰。
 
-站内所有链接、样式、脚本都是相对路径，无论是用户站点还是项目站点（带子路径）都能直接工作。根目录的 `.nojekyll` 已就位，避免 GitHub 的 Jekyll 处理干扰。
-
-> 如果 `git push` 时提示输入密码：GitHub 早已不支持账号密码，请用 Personal Access Token（classic 勾选 `repo` 即可）当密码，或者配好 SSH key 后用 SSH 地址。
+> 本机直连 github.com 不通，git 走的是本机代理并需关闭证书吊销检查：`GIT_SSL_NO_VERIFY=true git push`。推送时如弹窗要求登录，按提示在浏览器里授权即可。
 
 ## 扩展（按需，目前均未启用）
 
